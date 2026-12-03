@@ -1,0 +1,9 @@
+Package: com.rameboi.classroom
+Name: Classroom
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Lightweight WebKit-based Google Classroom client for old 32-bit iOS
+Maintainer: RameBoi
+Author: RameBoi
+Section: Applications
+Depends:
